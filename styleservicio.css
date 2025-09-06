@@ -1,0 +1,45 @@
+/* RESETEO */
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif}
+body{background:#fff;color:#333;display:flex;flex-direction:column;min-height:100vh}
+
+/* NAV */
+nav{background:#f34e86;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:15px 50px}
+nav .logo{display:flex;align-items:center;gap:10px}
+nav .logo img{width:50px;height:50px}
+nav h1{font-size:22px}
+nav ul{display:flex;gap:25px;list-style:none}
+nav ul li a{color:#fff;text-decoration:none;font-weight:bold}
+nav ul li a.active,nav ul li a:hover{text-decoration:underline}
+
+/* TITULOS */
+.titulo{text-align:center;margin:22px 0 8px 0}
+.subtitulo{text-align:center;margin:20px 0}
+
+/* LAYOUT */
+.paneles{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;padding:10px 20px}
+.fila-centro{display:flex;justify-content:center;padding:10px 20px}
+
+/* CAJAS */
+.caja{border:1px solid #f77fa5;border-radius:12px;padding:18px;width:420px;background:#fff}
+.caja-sm{width:420px}
+
+/* FORM */
+.form{display:flex;flex-direction:column;gap:10px;margin-bottom:12px}
+.form input{padding:9px;border:1px solid #ccc;border-radius:10px}
+.btn-primary{background:#f34e86;color:#fff;border:none;padding:10px 14px;border-radius:22px;font-weight:bold;cursor:pointer}
+.btn-primary:hover{background:#d93f74}
+
+/* TABLAS */
+table{width:100%;border-collapse:collapse}
+thead{background:#f34e86;color:#fff}
+thead th{padding:10px;text-align:center}
+tbody td{border:1px solid #f77fa5;padding:8px;text-align:center}
+.totales td{background:#ffe5ef}
+.btn-delete{background:#dc3545;color:#fff;padding:6px 10px;border-radius:8px;text-decoration:none}
+.btn-delete:hover{background:#a71d2a}
+
+/* FOOTER */
+footer{margin-top:auto;background:#f34e86;color:#fff;text-align:center;padding:18px}
+footer .social{margin-top:10px;display:flex;justify-content:center;gap:14px}
+footer .social img{width:34px;height:34px;transition:transform .3s}
+footer .social img:hover{transform:scale(1.15)}

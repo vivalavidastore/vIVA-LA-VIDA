@@ -1,0 +1,102 @@
+/* ===== RESETEO ===== */
+* { margin:0; padding:0; box-sizing:border-box; font-family:Arial, sans-serif; }
+body { background:#fff; color:#333; display:flex; flex-direction:column; min-height:100vh; }
+
+/* ===== NAVBAR ===== */
+nav {
+  background:#f34e86;
+  color:#fff;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 50px;
+}
+nav .logo { display:flex; align-items:center; gap:10px; }
+nav .logo img { width:50px; height:50px; }
+nav h1 { font-size:22px; }
+nav ul { display:flex; gap:25px; list-style:none; }
+nav ul li a { color:white; text-decoration:none; font-weight:bold; }
+nav ul li a:hover { text-decoration:underline; }
+
+/* ===== BOTONES ===== */
+.add-btn {
+  background:#f34e86;
+  color:white;
+  padding:10px 20px;
+  border:none;
+  border-radius:25px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:.3s;
+}
+.add-btn:hover { background:#d93f74; }
+
+.btn {
+  padding:6px 12px;
+  border-radius:8px;
+  text-decoration:none;
+  color:white;
+  font-weight:bold;
+  cursor:pointer;
+  border:none;
+  transition: background .3s, transform .2s;
+}
+.btn:hover { transform: scale(1.05); }
+
+/* EDITAR */
+.btn-edit { background:#17a2b8; }        /* Celeste */
+.btn-edit:hover { background:#138496; }
+
+/* GUARDAR */
+.btn-save { background:#28a745; }        /* Verde */
+.btn-save:hover { background:#1e7e34; }
+
+/* CANCELAR */
+.btn-cancel { background:#ffc107; color:#333; }  /* Amarillo */
+.btn-cancel:hover { background:#e0a800; color:white; }
+
+/* ELIMINAR */
+.btn-delete { background:#dc3545; }      /* Rojo */
+.btn-delete:hover { background:#a71d2a; }
+
+
+/* ===== TABLA ===== */
+table { width:100%; border-collapse:collapse; margin-top:20px; }
+thead { background:#f34e86; color:white; }
+thead th { padding:10px; text-align:center; }
+tbody td { border:1px solid #f77fa5; padding:8px; text-align:center; }
+tbody input, tbody select { padding:5px; border:1px solid #ccc; border-radius:5px; }
+
+/* ===== PAGINACIÓN ===== */
+.pagination {
+  margin: 20px 0;
+  text-align: center;
+}
+.pagination a {
+  margin: 0 5px;
+  padding: 8px 12px;
+  border: 1px solid #f34e86;
+  border-radius: 5px;
+  text-decoration: none;
+  color: #f34e86;
+  font-weight: bold;
+}
+.pagination a.active {
+  background: #f34e86;
+  color: white;
+}
+.pagination a:hover {
+  background: #f77fa5;
+  color: white;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  margin-top:auto;
+  background:#f34e86;
+  color:white;
+  text-align:center;
+  padding:20px;
+}
+footer .social img { width:40px; height:40px; transition: transform .3s; margin: 0 8px; }
+footer .social img:hover { transform:scale(1.2); }
